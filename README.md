@@ -36,7 +36,7 @@ export HAC_BASE_URL=http://localhost:8000/v1 HAC_MODEL=Qwen/Qwen3.6-35B-A3B-FP8
 ## Run
 
 ```bash
-python scripts/run_exp.py main        # Table 3
+python scripts/run_exp.py main        # Table 2
 python scripts/run_exp.py rare        # Figure 3a
 python scripts/run_exp.py accidents   # Figure 3b
 python scripts/run_exp.py long        # Figure 4
