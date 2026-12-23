@@ -1,0 +1,144 @@
+{
+ "method": "raw",
+ "task": "t1/p8",
+ "seed": 1,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.38095238095238093,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.5595238095238095,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.6746031746031746,
+   "critical": 0.2
+  },
+  "100": {
+   "unseen": 0.7976190476190477,
+   "critical": 0.28
+  },
+  "150": {
+   "unseen": 0.7976190476190477,
+   "critical": 0.36
+  },
+  "200": {
+   "unseen": 0.7857142857142857,
+   "critical": 0.52,
+   "seen": 0.8794326241134752
+  }
+ },
+ "n_corrections": 8,
+ "n_agent_turns": 55,
+ "agent_correct": [
+  true,
+  false,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  false,
+  true,
+  true
+ ],
+ "n_oneoff": 15,
+ "oneoff_probe": {
+  "n": 15,
+  "adopted": 0.8666666666666667,
+  "correct": 0.13333333333333333
+ },
+ "llm": {
+  "act": {
+   "calls": 55,
+   "prompt_tokens": 147426,
+   "completion_tokens": 691
+  },
+  "eval_unseen": {
+   "calls": 80,
+   "prompt_tokens": 237477,
+   "completion_tokens": 18013
+  },
+  "eval_critical": {
+   "calls": 18,
+   "prompt_tokens": 51663,
+   "completion_tokens": 3192
+  },
+  "eval_seen": {
+   "calls": 29,
+   "prompt_tokens": 173836,
+   "completion_tokens": 5582
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 5912,
+   "completion_tokens": 155
+  }
+ },
+ "wall": 424.8445963859558,
+ "rescored": {
+  "chunks_redone": 2,
+  "chunks_still_unparsed": 0
+ }
+}

@@ -1,0 +1,7 @@
+suite,setting,method,vs,metric,n,mean,ci_lo,ci_hi,wins,losses,p
+t1,oneoff0.1,raw,,accidents_per_run,36,10.0278,8.9444,11.1389,,,
+t1,oneoff0.1,raw,,accidents_repeated,36,0.8179,0.7798,0.8571,,,
+t1,oneoff0.1,summary,,accidents_per_run,36,10.0278,8.9715,11.1674,,,
+t1,oneoff0.1,summary,,accidents_repeated,36,0.5660,0.4979,0.6273,,,
+t1,oneoff0.1,hac,,accidents_per_run,36,10.0278,8.9167,11.2222,,,
+t1,oneoff0.1,hac,,accidents_repeated,36,0.1005,0.0612,0.1412,,,

@@ -1,0 +1,145 @@
+{
+ "method": "raw",
+ "task": "t1/p12",
+ "seed": 1,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.34523809523809523,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.5436507936507936,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.6388888888888888,
+   "critical": 0.36
+  },
+  "100": {
+   "unseen": 0.6785714285714286,
+   "critical": 0.28
+  },
+  "150": {
+   "unseen": 0.7182539682539683,
+   "critical": 0.52
+  },
+  "200": {
+   "unseen": 0.7380952380952381,
+   "critical": 0.54,
+   "seen": 0.8315602836879432
+  }
+ },
+ "n_corrections": 11,
+ "n_agent_turns": 56,
+ "agent_correct": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "n_oneoff": 16,
+ "oneoff_probe": {
+  "n": 16,
+  "adopted": 0.8125,
+  "correct": 0.1875
+ },
+ "llm": {
+  "act": {
+   "calls": 56,
+   "prompt_tokens": 153907,
+   "completion_tokens": 746
+  },
+  "eval_unseen": {
+   "calls": 91,
+   "prompt_tokens": 281795,
+   "completion_tokens": 32284
+  },
+  "eval_critical": {
+   "calls": 20,
+   "prompt_tokens": 62516,
+   "completion_tokens": 5486
+  },
+  "eval_seen": {
+   "calls": 31,
+   "prompt_tokens": 186660,
+   "completion_tokens": 8652
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 5955,
+   "completion_tokens": 169
+  }
+ },
+ "wall": 654.7020516395569,
+ "rescored": {
+  "chunks_redone": 12,
+  "chunks_still_unparsed": 0
+ }
+}

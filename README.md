@@ -21,8 +21,10 @@ data/
   t2/tasks/    30 sampled users (g00-g05 = dev, the rest = test)
 scripts/
   run_exp.py   run an experiment
-  analyze.py   summarize results
-results/       summaries of our runs
+  analyze.py   compute the paper's numbers from per-run metrics
+results/
+  runs/        metrics.json of every run in the paper (<exp>/<setting>/<method>/<user>/s<seed>)
+  *.csv        the paper's numbers, computed from results/runs
 ```
 
 ## Setup
@@ -41,10 +43,16 @@ python scripts/run_exp.py rare        # Figure 3a
 python scripts/run_exp.py accidents   # Figure 3b
 python scripts/run_exp.py long        # Figure 4
 python scripts/run_exp.py names       # Table 3
-python scripts/analyze.py             # -> results/*.md
+python scripts/analyze.py --runs runs # -> runs/*.csv
 ```
 
-Each experiment uses 3 seeds per user. Rivest and the search-only variant (`hac_nollm`) do not need an LLM.
+Each experiment uses 3 seeds per user and writes `runs/<exp>/...`. Rivest and the search-only variant (`hac_nollm`) do not need an LLM.
+
+To get the paper's numbers from our runs without running anything:
+
+```bash
+python scripts/analyze.py             # reads results/runs, writes results/*.csv
+```
 
 ## Main results
 
@@ -58,4 +66,4 @@ Accuracy on held-out objects after 200 turns (Table 2):
 | Rivest | 58.3 | 78.8 |
 | **HaC** | **75.8** | **82.9** |
 
-HaC repeats 10% of one-time accidents (raw history 82%). Over 1000 turns it keeps the rare rule better (72.7 vs. 59.3) with one eighth of the LLM tokens. Full numbers are in `results/`.
+HaC repeats 10% of one-time accidents (raw history 82%). Over 1000 turns it keeps the rare rule better (72.7 vs. 59.3) with one eighth of the LLM tokens. Full numbers, with 95% CIs and paired sign tests, are in `results/*.csv`.

@@ -1,0 +1,100 @@
+{
+ "method": "raw",
+ "task": "t1/p8",
+ "seed": 1,
+ "cond": "basic",
+ "oneoff": 0.0,
+ "horizon": 200,
+ "checkpoints": [
+  20,
+  50,
+  100,
+  200
+ ],
+ "rule_control": [
+  0,
+  0.2
+ ],
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": [
+  "critical"
+ ],
+ "curve": {
+  "20": {
+   "critical": 0.32
+  },
+  "50": {
+   "critical": 0.4
+  },
+  "100": {
+   "critical": 0.56
+  },
+  "200": {
+   "critical": 0.72
+  }
+ },
+ "n_corrections": 10,
+ "n_agent_turns": 44,
+ "agent_correct": [
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "n_oneoff": 0,
+ "oneoff_probe": {},
+ "llm": {
+  "act": {
+   "calls": 44,
+   "prompt_tokens": 114440,
+   "completion_tokens": 567
+  },
+  "eval_critical": {
+   "calls": 12,
+   "prompt_tokens": 35743,
+   "completion_tokens": 2092
+  }
+ },
+ "wall": 48.795342445373535
+}

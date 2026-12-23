@@ -1,0 +1,126 @@
+{
+ "method": "zeroshot",
+ "task": "t2/g02",
+ "seed": 0,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.25793650793650796
+  },
+  "20": {
+   "unseen": 0.25793650793650796
+  },
+  "50": {
+   "unseen": 0.25
+  },
+  "100": {
+   "unseen": 0.25793650793650796
+  },
+  "150": {
+   "unseen": 0.25396825396825395
+  },
+  "200": {
+   "unseen": 0.26587301587301587,
+   "seen": 0.18439716312056736
+  }
+ },
+ "n_corrections": 40,
+ "n_agent_turns": 52,
+ "agent_correct": [
+  true,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  true,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  false,
+  false,
+  true,
+  false,
+  false,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "n_oneoff": 7,
+ "oneoff_probe": {
+  "n": 7,
+  "adopted": 0.0,
+  "correct": 0.14285714285714285
+ },
+ "llm": {
+  "act": {
+   "calls": 52,
+   "prompt_tokens": 10778,
+   "completion_tokens": 464
+  },
+  "eval_unseen": {
+   "calls": 78,
+   "prompt_tokens": 40182,
+   "completion_tokens": 15943
+  },
+  "eval_seen": {
+   "calls": 29,
+   "prompt_tokens": 15090,
+   "completion_tokens": 5938
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 289,
+   "completion_tokens": 71
+  }
+ },
+ "wall": 681.8085734844208
+}

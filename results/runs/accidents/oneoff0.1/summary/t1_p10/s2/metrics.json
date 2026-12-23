@@ -1,0 +1,151 @@
+{
+ "method": "summary",
+ "task": "t1/p10",
+ "seed": 2,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.3888888888888889,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.40476190476190477,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.5634920634920635,
+   "critical": 0.12
+  },
+  "100": {
+   "unseen": 0.6507936507936508,
+   "critical": 0.36
+  },
+  "150": {
+   "unseen": 0.7301587301587301,
+   "critical": 0.12
+  },
+  "200": {
+   "unseen": 0.746031746031746,
+   "critical": 0.08,
+   "seen": 0.8528368794326241
+  }
+ },
+ "n_corrections": 15,
+ "n_agent_turns": 61,
+ "agent_correct": [
+  false,
+  false,
+  false,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true
+ ],
+ "n_oneoff": 9,
+ "oneoff_probe": {
+  "n": 9,
+  "adopted": 0.6666666666666666,
+  "correct": 0.3333333333333333
+ },
+ "llm": {
+  "act": {
+   "calls": 61,
+   "prompt_tokens": 38282,
+   "completion_tokens": 573
+  },
+  "summary_update": {
+   "calls": 200,
+   "prompt_tokens": 130447,
+   "completion_tokens": 84064
+  },
+  "eval_unseen": {
+   "calls": 78,
+   "prompt_tokens": 68067,
+   "completion_tokens": 15590
+  },
+  "eval_critical": {
+   "calls": 18,
+   "prompt_tokens": 14721,
+   "completion_tokens": 3206
+  },
+  "eval_seen": {
+   "calls": 29,
+   "prompt_tokens": 34810,
+   "completion_tokens": 5804
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 1020,
+   "completion_tokens": 83
+  }
+ },
+ "wall": 2521.746523618698
+}

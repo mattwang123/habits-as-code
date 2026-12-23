@@ -1,0 +1,139 @@
+{
+ "method": "hac",
+ "task": "t1/p0",
+ "seed": 0,
+ "cond": "basic",
+ "oneoff": 0.0,
+ "horizon": 200,
+ "checkpoints": [
+  20,
+  50,
+  100,
+  200
+ ],
+ "rule_control": [
+  0,
+  0.2
+ ],
+ "params": {
+  "lam": 2.0,
+  "eps_obs": 0.05
+ },
+ "p_obs": 0.7,
+ "eval_only": [
+  "critical"
+ ],
+ "curve": {
+  "20": {
+   "critical": 0.96
+  },
+  "50": {
+   "critical": 0.96
+  },
+  "100": {
+   "critical": 0.92
+  },
+  "200": {
+   "critical": 0.84
+  }
+ },
+ "n_corrections": 12,
+ "n_agent_turns": 70,
+ "agent_correct": [
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true
+ ],
+ "n_oneoff": 0,
+ "oneoff_probe": {},
+ "llm": {
+  "propose": {
+   "calls": 13,
+   "prompt_tokens": 36468,
+   "completion_tokens": 9195
+  },
+  "label": {
+   "calls": 114,
+   "prompt_tokens": 33131,
+   "completion_tokens": 73568
+  },
+  "fix": {
+   "calls": 25,
+   "prompt_tokens": 43149,
+   "completion_tokens": 4524
+  },
+  "invent": {
+   "calls": 12,
+   "prompt_tokens": 24461,
+   "completion_tokens": 1661
+  }
+ },
+ "wall": 1635.831158876419
+}

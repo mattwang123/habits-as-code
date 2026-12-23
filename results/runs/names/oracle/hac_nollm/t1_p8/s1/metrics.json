@@ -1,0 +1,117 @@
+{
+ "method": "hac_nollm",
+ "task": "t1/p8",
+ "seed": 1,
+ "cond": "oracle",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": {
+  "lam": 2.0,
+  "eps_obs": 0.3
+ },
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.6428571428571429,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.6428571428571429,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.7936507936507936,
+   "critical": 0.16
+  },
+  "100": {
+   "unseen": 0.9206349206349206,
+   "critical": 1.0
+  },
+  "150": {
+   "unseen": 0.8968253968253969,
+   "critical": 1.0
+  },
+  "200": {
+   "unseen": 1.0,
+   "critical": 1.0,
+   "seen": 0.9858156028368794
+  }
+ },
+ "n_corrections": 6,
+ "n_agent_turns": 55,
+ "agent_correct": [
+  false,
+  false,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true
+ ],
+ "n_oneoff": 15,
+ "oneoff_probe": {
+  "n": 15,
+  "adopted": 0.0,
+  "correct": 0.9333333333333333
+ },
+ "llm": {},
+ "wall": 7.04635214805603
+}

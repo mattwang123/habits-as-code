@@ -1,0 +1,148 @@
+{
+ "method": "summary",
+ "task": "t1/p7",
+ "seed": 1,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.4603174603174603,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.4722222222222222,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.5357142857142857,
+   "critical": 0.3
+  },
+  "100": {
+   "unseen": 0.5833333333333334,
+   "critical": 0.32
+  },
+  "150": {
+   "unseen": 0.6349206349206349,
+   "critical": 0.4
+  },
+  "200": {
+   "unseen": 0.7261904761904762,
+   "critical": 0.34,
+   "seen": 0.7535460992907801
+  }
+ },
+ "n_corrections": 16,
+ "n_agent_turns": 58,
+ "agent_correct": [
+  false,
+  true,
+  false,
+  false,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "n_oneoff": 15,
+ "oneoff_probe": {
+  "n": 15,
+  "adopted": 0.5333333333333333,
+  "correct": 0.4666666666666667
+ },
+ "llm": {
+  "act": {
+   "calls": 58,
+   "prompt_tokens": 36925,
+   "completion_tokens": 548
+  },
+  "summary_update": {
+   "calls": 200,
+   "prompt_tokens": 135825,
+   "completion_tokens": 89465
+  },
+  "eval_unseen": {
+   "calls": 78,
+   "prompt_tokens": 70329,
+   "completion_tokens": 15978
+  },
+  "eval_critical": {
+   "calls": 18,
+   "prompt_tokens": 15243,
+   "completion_tokens": 3290
+  },
+  "eval_seen": {
+   "calls": 29,
+   "prompt_tokens": 36318,
+   "completion_tokens": 5963
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 1168,
+   "completion_tokens": 152
+  }
+ },
+ "wall": 2979.4855506420135
+}

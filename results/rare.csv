@@ -1,0 +1,13 @@
+suite,setting,method,vs,metric,n,mean,ci_lo,ci_hi,wins,losses,p
+t1,freq0.02,raw,,rare_rule_acc,36,0.2522,0.2072,0.2950,,,
+t1,freq0.02,summary,,rare_rule_acc,36,0.2444,0.1978,0.2939,,,
+t1,freq0.02,hac,,rare_rule_acc,36,0.3511,0.2683,0.4317,,,
+t1,freq0.02,hac,raw,rare_rule_acc,36,0.0989,0.0233,0.1739,22,13,0.1755
+t1,freq0.05,raw,,rare_rule_acc,36,0.5711,0.5389,0.6028,,,
+t1,freq0.05,summary,,rare_rule_acc,36,0.3789,0.3417,0.4189,,,
+t1,freq0.05,hac,,rare_rule_acc,36,0.6878,0.6472,0.7228,,,
+t1,freq0.05,hac,raw,rare_rule_acc,36,0.1167,0.0656,0.1661,27,8,0.0019
+t1,freq0.2,raw,,rare_rule_acc,36,0.8583,0.8144,0.9022,,,
+t1,freq0.2,summary,,rare_rule_acc,36,0.5789,0.5039,0.6611,,,
+t1,freq0.2,hac,,rare_rule_acc,36,0.8700,0.8389,0.8989,,,
+t1,freq0.2,hac,raw,rare_rule_acc,36,0.0117,-0.0356,0.0561,16,17,1.0000

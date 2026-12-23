@@ -1,0 +1,142 @@
+{
+ "method": "summary",
+ "task": "t1/p3",
+ "seed": 0,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.5833333333333334,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.6309523809523809,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.7341269841269841,
+   "critical": 0.04
+  },
+  "100": {
+   "unseen": 0.7420634920634921,
+   "critical": 0.08
+  },
+  "150": {
+   "unseen": 0.7420634920634921,
+   "critical": 0.04
+  },
+  "200": {
+   "unseen": 0.7182539682539683,
+   "critical": 0.2,
+   "seen": 0.7606382978723404
+  }
+ },
+ "n_corrections": 14,
+ "n_agent_turns": 52,
+ "agent_correct": [
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true
+ ],
+ "n_oneoff": 7,
+ "oneoff_probe": {
+  "n": 7,
+  "adopted": 0.7142857142857143,
+  "correct": 0.2857142857142857
+ },
+ "llm": {
+  "summary_update": {
+   "calls": 200,
+   "prompt_tokens": 122714,
+   "completion_tokens": 76443
+  },
+  "act": {
+   "calls": 52,
+   "prompt_tokens": 30016,
+   "completion_tokens": 467
+  },
+  "eval_unseen": {
+   "calls": 78,
+   "prompt_tokens": 66351,
+   "completion_tokens": 14970
+  },
+  "eval_critical": {
+   "calls": 18,
+   "prompt_tokens": 14325,
+   "completion_tokens": 3174
+  },
+  "eval_seen": {
+   "calls": 29,
+   "prompt_tokens": 33302,
+   "completion_tokens": 5526
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 917,
+   "completion_tokens": 70
+  }
+ },
+ "wall": 3749.437973499298
+}

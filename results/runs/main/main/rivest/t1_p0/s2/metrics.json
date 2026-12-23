@@ -1,0 +1,121 @@
+{
+ "method": "rivest",
+ "task": "t1/p0",
+ "seed": 2,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.45634920634920634,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.5992063492063492,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.40476190476190477,
+   "critical": 0.0
+  },
+  "100": {
+   "unseen": 0.6190476190476191,
+   "critical": 0.0
+  },
+  "150": {
+   "unseen": 0.5714285714285714,
+   "critical": 0.0
+  },
+  "200": {
+   "unseen": 0.5952380952380952,
+   "critical": 0.0,
+   "seen": 0.648936170212766
+  }
+ },
+ "n_corrections": 24,
+ "n_agent_turns": 62,
+ "agent_correct": [
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  false,
+  false,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  false
+ ],
+ "n_oneoff": 7,
+ "oneoff_probe": {
+  "n": 7,
+  "adopted": 0.0,
+  "correct": 0.7142857142857143
+ },
+ "llm": {},
+ "wall": 6.626775503158569
+}

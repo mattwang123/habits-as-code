@@ -1,0 +1,150 @@
+{
+ "method": "raw",
+ "task": "t1/p5",
+ "seed": 2,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.4166666666666667,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.4126984126984127,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.6547619047619048,
+   "critical": 0.04
+  },
+  "100": {
+   "unseen": 0.7936507936507936,
+   "critical": 0.04
+  },
+  "150": {
+   "unseen": 0.7857142857142857,
+   "critical": 0.04
+  },
+  "200": {
+   "unseen": 0.7698412698412699,
+   "critical": 0.04,
+   "seen": 0.8847517730496454
+  }
+ },
+ "n_corrections": 13,
+ "n_agent_turns": 61,
+ "agent_correct": [
+  false,
+  false,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false
+ ],
+ "n_oneoff": 9,
+ "oneoff_probe": {
+  "n": 9,
+  "adopted": 0.8888888888888888,
+  "correct": 0.1111111111111111
+ },
+ "llm": {
+  "act": {
+   "calls": 61,
+   "prompt_tokens": 185424,
+   "completion_tokens": 812
+  },
+  "eval_unseen": {
+   "calls": 81,
+   "prompt_tokens": 252718,
+   "completion_tokens": 20201
+  },
+  "eval_critical": {
+   "calls": 19,
+   "prompt_tokens": 57565,
+   "completion_tokens": 3681
+  },
+  "eval_seen": {
+   "calls": 31,
+   "prompt_tokens": 190745,
+   "completion_tokens": 8888
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 5971,
+   "completion_tokens": 84
+  }
+ },
+ "wall": 538.9723782539368,
+ "rescored": {
+  "chunks_redone": 5,
+  "chunks_still_unparsed": 0
+ }
+}

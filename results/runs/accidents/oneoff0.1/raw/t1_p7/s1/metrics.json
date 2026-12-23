@@ -1,0 +1,147 @@
+{
+ "method": "raw",
+ "task": "t1/p7",
+ "seed": 1,
+ "cond": "basic",
+ "oneoff": 0.1,
+ "horizon": 200,
+ "checkpoints": [
+  10,
+  20,
+  50,
+  100,
+  150,
+  200
+ ],
+ "rule_control": null,
+ "params": null,
+ "p_obs": 0.7,
+ "eval_only": null,
+ "curve": {
+  "10": {
+   "unseen": 0.5158730158730159,
+   "critical": 0.0
+  },
+  "20": {
+   "unseen": 0.5277777777777778,
+   "critical": 0.0
+  },
+  "50": {
+   "unseen": 0.47619047619047616,
+   "critical": 0.24
+  },
+  "100": {
+   "unseen": 0.6071428571428571,
+   "critical": 0.68
+  },
+  "150": {
+   "unseen": 0.5992063492063492,
+   "critical": 0.84
+  },
+  "200": {
+   "unseen": 0.626984126984127,
+   "critical": 0.62,
+   "seen": 0.874113475177305
+  }
+ },
+ "n_corrections": 15,
+ "n_agent_turns": 58,
+ "agent_correct": [
+  false,
+  true,
+  false,
+  false,
+  false,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true,
+  false,
+  true,
+  true,
+  true
+ ],
+ "n_oneoff": 15,
+ "oneoff_probe": {
+  "n": 15,
+  "adopted": 0.7333333333333333,
+  "correct": 0.26666666666666666
+ },
+ "llm": {
+  "act": {
+   "calls": 58,
+   "prompt_tokens": 170380,
+   "completion_tokens": 791
+  },
+  "eval_unseen": {
+   "calls": 93,
+   "prompt_tokens": 304755,
+   "completion_tokens": 36710
+  },
+  "eval_critical": {
+   "calls": 19,
+   "prompt_tokens": 59728,
+   "completion_tokens": 4148
+  },
+  "eval_seen": {
+   "calls": 31,
+   "prompt_tokens": 193129,
+   "completion_tokens": 8433
+  },
+  "eval_oneoff": {
+   "calls": 1,
+   "prompt_tokens": 6143,
+   "completion_tokens": 150
+  }
+ },
+ "wall": 467.07722544670105,
+ "rescored": {
+  "chunks_redone": 15,
+  "chunks_still_unparsed": 0
+ }
+}
