@@ -1,4 +1,4 @@
-"""M1 — DSL for user habits: an ordered decision list (first matching rule wins, default ends the list).
+"""The program language for user habits: an ordered decision list (first matching rule wins, default ends the list).
 
 Grammar (frozen v1.0, see docs/SCHEMA.md):
     program  := (define | rule)* default

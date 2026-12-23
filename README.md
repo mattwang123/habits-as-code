@@ -15,6 +15,7 @@ habits/
   runner.py    one run: user and agent interact, the agent is tested at checkpoints
   prompts.py   all prompts
   llm.py       LLM client (any OpenAI-compatible server)
+  tasks.py     loads the objects, places and users
 data/
   world.json   204 objects (141 seen, 63 held out), 16 places, 2 contexts
   t1/tasks/    13 hand-written users (p0 = dev, p1-p12 = test)

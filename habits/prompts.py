@@ -97,13 +97,6 @@ Rewrite this program so that it is valid in the DSL (use only the listed attribu
 {program}
 ```"""
 
-T2_FILTER = """Here is a set of household tidying habits written as an ordered rule list (first matching rule wins). Attributes: category, hazardous (dangerous for a small child), fragile, valuable, private (embarrassing if guests see it), perishable, frequent_use, kids_item. ctx.guests = visitors present; ctx.toddler = small child present.
-
-{program}
-
-Could a real person plausibly hold this whole set of habits? Rate commonsense plausibility from 1 (absurd, e.g. food kept in the garage, socks in the fridge) to 5 (entirely natural). A habit can be idiosyncratic and still plausible. Answer as JSON: {{"reason": "...", "score": <1-5>}}"""
-
-
 def strip_define(text):
     """No-invention ablation. The DSL text is kept IDENTICAL (removing lines changed the model's output format and
     broke parsing); instead `define` is explicitly disabled. compile() rejects any program that still uses it."""

@@ -64,7 +64,7 @@ METRICS = {
     "agent_llm_tokens_M": tokens_m,
 }
 # experiment -> (metrics reported, metrics compared HaC vs. baseline, baselines)
-PLAN = {
+TABLES = {
     "main": (["unseen_acc", "corrections_to_80"], ["unseen_acc"], ORDER),
     "rare": (["rare_rule_acc"], ["rare_rule_acc"], ["raw"]),
     "accidents": (["accidents_per_run", "accidents_repeated"], [], []),
@@ -78,7 +78,7 @@ def by(rows, **kw):
 
 
 def analyze(rows, exp, rng):
-    report, compare, baselines = PLAN[exp]
+    report, compare, baselines = TABLES[exp]
     out = []
     groups = sorted({(m["suite"], m["setting"]) for m in rows})
     for suite, setting in groups:
