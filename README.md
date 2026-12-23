@@ -36,11 +36,11 @@ export HAC_BASE_URL=http://localhost:8000/v1 HAC_MODEL=Qwen/Qwen3.6-35B-A3B-FP8
 ## Run
 
 ```bash
-python scripts/run_exp.py main        # Table 1
+python scripts/run_exp.py main        # Table 3
 python scripts/run_exp.py rare        # Figure 3a
 python scripts/run_exp.py accidents   # Figure 3b
 python scripts/run_exp.py long        # Figure 4
-python scripts/run_exp.py names       # Table 2
+python scripts/run_exp.py names       # Table 3
 python scripts/analyze.py             # -> results/*.md
 ```
 
@@ -48,7 +48,7 @@ Each experiment uses 3 seeds per user. Rivest and the search-only variant (`hac_
 
 ## Main results
 
-Accuracy on held-out objects after 200 turns (Table 1):
+Accuracy on held-out objects after 200 turns (Table 2):
 
 | | T1 | T2 |
 |---|---|---|

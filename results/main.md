@@ -1,4 +1,4 @@
-# Main comparison (Table 1): 200 turns, 10% accidents
+# Main comparison (Table 2): 200 turns, 10% accidents
 
 
 ## T1

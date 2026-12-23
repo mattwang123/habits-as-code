@@ -1,4 +1,4 @@
-# What the LLM adds (Table 2): unseen acc @200
+# What the LLM adds (Table 3): unseen acc @200
 
 | method | object names only | true attributes |
 |---|---|---|

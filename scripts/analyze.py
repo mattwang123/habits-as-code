@@ -74,7 +74,7 @@ ORDER = ["zeroshot", "raw", "raw_8k", "summary", "llmprog", "rivest", "hac_nollm
 
 
 def report_main(rows):
-    L = ["# Main comparison (Table 1): 200 turns, 10% accidents\n"]
+    L = ["# Main comparison (Table 2): 200 turns, 10% accidents\n"]
     for suite in ["t1", "t2"]:
         R = by(rows, suite=suite)
         L += [f"\n## {suite.upper()}\n", "| method | runs | unseen acc @200 | corrections to 80% |", "|---|---|---|---|"]
@@ -126,7 +126,7 @@ def report_long(rows):
 
 
 def report_names(rows):
-    L = ["# What the LLM adds (Table 2): unseen acc @200\n", "| method | object names only | true attributes |", "|---|---|---|"]
+    L = ["# What the LLM adds (Table 3): unseen acc @200\n", "| method | object names only | true attributes |", "|---|---|---|"]
     for x in methods_in(rows, ORDER):
         cells = [fmt(*boot([final(m) for m in ms])) if (ms := by(rows, method=x, setting=c)) else "-" for c in ["names", "oracle"]]
         L.append(f"| {x} | " + " | ".join(cells) + " |")

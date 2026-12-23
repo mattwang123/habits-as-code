@@ -3,11 +3,11 @@
 python scripts/run_exp.py <EXP> [--methods m1,m2] [--nproc 32] [--dry]
 
 EXP        paper                      what changes
-main       Table 1                    T1 + T2 users, 200 turns, 10% accidents
+main       Table 2                    T1 + T2 users, 200 turns, 10% accidents
 rare       Fig. 3a                    T1, the rare rule fires on 20% / 5% / 2% of turns, no accidents
 accidents  Fig. 3b                    T1, 200 turns, 10% accidents (probe: is each accident repeated?)
 long       Fig. 4                     T1, 1000 turns, 10% accidents
-names      Table 2                    T1, object names only vs. true attributes
+names      Table 3                    T1, object names only vs. true attributes
 
 Output: runs/<EXP>/<setting>/<method>/<task>/s<seed>/{metrics.json, checkpoints.jsonl, events.jsonl, llm.jsonl.gz}
 """
