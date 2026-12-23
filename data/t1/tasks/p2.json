@@ -1,0 +1,36 @@
+{
+ "id": "t1/p2",
+ "suite": "t1",
+ "split": "test",
+ "description": "Graduate student; work things live on the desk unless guests are over.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == instrument_guitar -> closet\nif category == paper and ctx.guests -> bookshelf\nif category == paper -> desk\nif category == stationery -> desk\nif category == electronics and not ctx.guests -> desk\nif category == electronics -> living_room_shelf\nif category == food -> pantry\nif category == drink -> fridge\nif category == clothing -> dresser\ndefault -> kitchen_cabinet",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  20,
+  20,
+  42,
+  27,
+  27,
+  116,
+  8,
+  40,
+  226
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  8,
+  8,
+  18,
+  12,
+  12,
+  56,
+  4,
+  16,
+  102
+ ]
+}

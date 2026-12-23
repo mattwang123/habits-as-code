@@ -1,0 +1,12 @@
+{
+ "id": "t2/g01",
+ "suite": "t2",
+ "split": "dev",
+ "description": "sampled from DSL",
+ "program": "if category == toiletry and ctx.toddler -> bathroom_cabinet\nif category == paper -> entry_table\nif fragile -> kitchen_cabinet\nif category == toiletry and ctx.guests -> bathroom_cabinet\nif category == food -> fridge\ndefault -> desk",
+ "critical_rule": null,
+ "n_rules": 5,
+ "n_exceptions": 0,
+ "n_ctx": 2,
+ "plausibility": 5
+}

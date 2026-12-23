@@ -1,0 +1,36 @@
+{
+ "id": "t1/p7",
+ "suite": "t1",
+ "split": "test",
+ "description": "Family with older kids; toys and games in the toy box, but put away in the closet when guests come.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == board_game -> bookshelf\nif kids_item and ctx.guests -> closet\nif kids_item -> toy_box\nif category == leisure -> toy_box\nif perishable -> fridge\nif category == food -> pantry\nif category == cleaning -> laundry_room\nif category == clothing -> closet\nif category == linen -> closet\ndefault -> living_room_shelf",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  14,
+  14,
+  8,
+  60,
+  60,
+  30,
+  40,
+  24,
+  276
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  6,
+  6,
+  8,
+  36,
+  20,
+  18,
+  16,
+  12,
+  114
+ ]
+}

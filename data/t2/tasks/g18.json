@@ -1,0 +1,12 @@
+{
+ "id": "t2/g18",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == personal -> desk\nif category == decor and ctx.guests -> bookshelf\nif category == decor -> living_room_shelf\nif hazardous -> high_shelf\nif category == drink -> kitchen_cabinet\nif private -> dresser\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 6,
+ "n_exceptions": 0,
+ "n_ctx": 1,
+ "plausibility": 5
+}

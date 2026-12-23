@@ -1,0 +1,12 @@
+{
+ "id": "t2/g22",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == leisure -> toy_box\nif category == drink and ctx.toddler -> pantry\nif obj == shoes -> entry_table\nif obj == table_cloth -> laundry_room\nif perishable -> fridge\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 3,
+ "n_exceptions": 2,
+ "n_ctx": 1,
+ "plausibility": 5
+}

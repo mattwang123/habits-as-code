@@ -1,0 +1,12 @@
+{
+ "id": "t2/g04",
+ "suite": "t2",
+ "split": "dev",
+ "description": "sampled from DSL",
+ "program": "if fragile -> high_shelf\nif category == clothing -> laundry_room\nif kids_item -> toy_box\nif perishable -> fridge\nif category == kitchenware -> kitchen_drawer\nif category == linen -> closet\nif category == cleaning -> high_shelf\ndefault -> bookshelf",
+ "critical_rule": null,
+ "n_rules": 7,
+ "n_exceptions": 0,
+ "n_ctx": 0,
+ "plausibility": 5
+}

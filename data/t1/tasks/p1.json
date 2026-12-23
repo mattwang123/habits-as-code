@@ -1,0 +1,36 @@
+{
+ "id": "t1/p1",
+ "suite": "t1",
+ "split": "test",
+ "description": "Home chef; separates fragile dishware from utensils, keeps cleaning supplies in the laundry room.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif perishable -> fridge\nif category == drink -> fridge\nif category == food -> pantry\nif fragile and category == kitchenware -> kitchen_cabinet\nif category == kitchenware -> kitchen_drawer\nif category == cleaning -> laundry_room\nif obj == headset -> desk\nif frequent_use and not ctx.guests -> entry_table\nif category == clothing -> dresser\ndefault -> bookshelf",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  60,
+  4,
+  60,
+  28,
+  46,
+  30,
+  4,
+  14,
+  38,
+  246
+ ],
+ "fires_unseen": [
+  16,
+  36,
+  0,
+  24,
+  12,
+  14,
+  18,
+  0,
+  16,
+  12,
+  104
+ ]
+}

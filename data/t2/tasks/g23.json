@@ -1,0 +1,12 @@
+{
+ "id": "t2/g23",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == tool -> high_shelf\nif obj == comb -> bathroom_cabinet\nif obj == towel -> laundry_room\nif category == decor -> bookshelf\nif category == cleaning and ctx.toddler -> kitchen_cabinet\nif category == cleaning -> high_shelf\nif obj == glass -> desk\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 4,
+ "n_exceptions": 3,
+ "n_ctx": 1,
+ "plausibility": 5
+}

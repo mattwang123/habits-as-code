@@ -1,0 +1,38 @@
+{
+ "id": "t1/p3",
+ "suite": "t1",
+ "split": "test",
+ "description": "Careful host; hides valuables and private items when guests visit.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif private and ctx.guests -> bedroom_drawer\nif valuable and ctx.guests -> bedroom_drawer\nif category == toiletry -> bathroom_cabinet\nif category == linen -> closet\nif category == clothing -> closet\nif perishable -> fridge\nif category == food -> pantry\nif category == cleaning -> garage\nif obj == candle -> living_room_shelf\nif fragile -> kitchen_cabinet\ndefault -> desk",
+ "critical_rule": 0,
+ "n_rules": 11,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  25,
+  11,
+  39,
+  24,
+  38,
+  60,
+  60,
+  30,
+  2,
+  36,
+  205
+ ],
+ "fires_unseen": [
+  16,
+  9,
+  8,
+  17,
+  12,
+  14,
+  36,
+  24,
+  18,
+  0,
+  22,
+  76
+ ]
+}

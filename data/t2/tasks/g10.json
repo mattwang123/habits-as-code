@@ -1,0 +1,12 @@
+{
+ "id": "t2/g10",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if perishable -> fridge\nif category == electronics and frequent_use -> entry_table\nif category == decor -> living_room_shelf\nif category == personal -> desk\nif category == stationery and kids_item -> toy_box\nif category == stationery -> bookshelf\nif category == cleaning -> high_shelf\nif category == tool -> kitchen_drawer\ndefault -> garage",
+ "critical_rule": null,
+ "n_rules": 8,
+ "n_exceptions": 0,
+ "n_ctx": 0,
+ "plausibility": 4
+}

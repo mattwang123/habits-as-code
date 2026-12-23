@@ -1,0 +1,12 @@
+{
+ "id": "t2/g14",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if private and ctx.guests -> bedroom_drawer\nif valuable -> desk\nif hazardous -> high_shelf\nif category == cleaning and not ctx.toddler -> kitchen_cabinet\nif frequent_use -> entry_table\nif category == linen -> dresser\nif fragile -> living_room_shelf\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 7,
+ "n_exceptions": 0,
+ "n_ctx": 2,
+ "plausibility": 4
+}

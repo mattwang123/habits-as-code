@@ -1,0 +1,36 @@
+{
+ "id": "t1/p9",
+ "suite": "t1",
+ "split": "test",
+ "description": "DIY enthusiast; tools, cleaning and anything hazardous in the garage, electronics on the desk.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == radio -> garage\nif hazardous -> garage\nif category == tool -> garage\nif category == cleaning -> garage\nif category == electronics -> desk\nif private and ctx.guests -> dresser\nif category == food -> pantry\nif category == drink -> fridge\nif category == clothing -> closet\ndefault -> bookshelf",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  34,
+  8,
+  20,
+  48,
+  24,
+  116,
+  4,
+  38,
+  234
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  16,
+  4,
+  16,
+  24,
+  8,
+  56,
+  4,
+  14,
+  94
+ ]
+}

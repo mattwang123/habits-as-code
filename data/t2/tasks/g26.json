@@ -1,0 +1,12 @@
+{
+ "id": "t2/g26",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == electronics and valuable -> desk\nif fragile and not ctx.guests -> high_shelf\nif category == kitchenware and frequent_use -> desk\nif valuable -> bedroom_drawer\nif category == stationery -> desk\nif category == kitchenware and fragile -> high_shelf\nif category == food -> fridge\nif category == tool -> high_shelf\ndefault -> bookshelf",
+ "critical_rule": null,
+ "n_rules": 8,
+ "n_exceptions": 0,
+ "n_ctx": 1,
+ "plausibility": 5
+}

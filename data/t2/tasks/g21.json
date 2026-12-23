@@ -1,0 +1,12 @@
+{
+ "id": "t2/g21",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == food and not ctx.guests -> kitchen_cabinet\nif category == food and ctx.guests -> pantry\ndefault -> desk",
+ "critical_rule": null,
+ "n_rules": 2,
+ "n_exceptions": 0,
+ "n_ctx": 2,
+ "plausibility": 5
+}

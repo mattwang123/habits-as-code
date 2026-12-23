@@ -1,0 +1,12 @@
+{
+ "id": "t2/g17",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == paper -> entry_table\nif category == cleaning and ctx.toddler -> kitchen_cabinet\nif private -> bedroom_drawer\nif frequent_use -> entry_table\nif category == stationery and kids_item and ctx.toddler -> toy_box\nif kids_item -> living_room_shelf\nif category == decor -> bookshelf\nif hazardous -> high_shelf\ndefault -> desk",
+ "critical_rule": null,
+ "n_rules": 8,
+ "n_exceptions": 0,
+ "n_ctx": 2,
+ "plausibility": 5
+}

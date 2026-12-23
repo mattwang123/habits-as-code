@@ -1,0 +1,36 @@
+{
+ "id": "t1/p12",
+ "suite": "t1",
+ "split": "test",
+ "description": "Shared-house tenant; keeps most belongings in the bedroom, food split between fridge and own cabinet.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif perishable -> fridge\nif category == food -> kitchen_cabinet\nif category == drink -> kitchen_cabinet\nif obj == towel -> bathroom_cabinet\nif private and ctx.guests -> bedroom_drawer\nif frequent_use -> desk\nif category == clothing -> closet\nif category == toiletry -> dresser\nif category == electronics -> desk\ndefault -> bedroom_drawer",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  60,
+  60,
+  4,
+  4,
+  25,
+  36,
+  34,
+  37,
+  42,
+  228
+ ],
+ "fires_unseen": [
+  16,
+  36,
+  24,
+  0,
+  0,
+  9,
+  32,
+  6,
+  13,
+  16,
+  100
+ ]
+}

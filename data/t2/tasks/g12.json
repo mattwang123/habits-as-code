@@ -1,0 +1,12 @@
+{
+ "id": "t2/g12",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == toiletry -> bedroom_drawer\nif category == personal -> bedroom_drawer\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 2,
+ "n_exceptions": 0,
+ "n_ctx": 0,
+ "plausibility": 5
+}

@@ -1,0 +1,12 @@
+{
+ "id": "t2/g19",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == tool -> high_shelf\nif category == stationery -> bookshelf\nif category == personal -> bedroom_drawer\ndefault -> desk",
+ "critical_rule": null,
+ "n_rules": 3,
+ "n_exceptions": 0,
+ "n_ctx": 0,
+ "plausibility": 5
+}

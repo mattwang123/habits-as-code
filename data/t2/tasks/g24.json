@@ -1,0 +1,12 @@
+{
+ "id": "t2/g24",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if category == clothing and private -> dresser\nif category == electronics -> living_room_shelf\nif hazardous and ctx.toddler -> high_shelf\ndefault -> closet",
+ "critical_rule": null,
+ "n_rules": 3,
+ "n_exceptions": 0,
+ "n_ctx": 1,
+ "plausibility": 5
+}

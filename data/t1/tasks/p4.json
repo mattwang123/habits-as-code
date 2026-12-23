@@ -1,0 +1,36 @@
+{
+ "id": "t1/p4",
+ "suite": "t1",
+ "split": "test",
+ "description": "Retired minimalist; everyday items by the door, tools and cleaning in the garage.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == keys -> bedroom_drawer\nif frequent_use -> entry_table\nif perishable -> fridge\nif category == food -> pantry\nif category == clothing -> dresser\nif category == paper -> bookshelf\nif category == cleaning -> garage\nif category == tool -> garage\nif kids_item and ctx.guests -> living_room_shelf\ndefault -> kitchen_cabinet",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  36,
+  60,
+  60,
+  36,
+  36,
+  30,
+  14,
+  14,
+  240
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  32,
+  36,
+  24,
+  8,
+  12,
+  18,
+  6,
+  2,
+  98
+ ]
+}

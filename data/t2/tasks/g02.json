@@ -1,0 +1,12 @@
+{
+ "id": "t2/g02",
+ "suite": "t2",
+ "split": "dev",
+ "description": "sampled from DSL",
+ "program": "if obj == clothes_hat -> living_room_shelf\nif category == linen and ctx.toddler -> laundry_room\nif category == cleaning -> high_shelf\nif category == leisure -> bookshelf\nif category == personal -> bedroom_drawer\nif category == toiletry -> high_shelf\nif perishable and ctx.toddler -> fridge\ndefault -> kitchen_cabinet",
+ "critical_rule": null,
+ "n_rules": 6,
+ "n_exceptions": 1,
+ "n_ctx": 2,
+ "plausibility": 5
+}

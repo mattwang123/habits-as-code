@@ -1,0 +1,12 @@
+{
+ "id": "t2/g05",
+ "suite": "t2",
+ "split": "dev",
+ "description": "sampled from DSL",
+ "program": "if obj == hairbrush -> bathroom_cabinet\nif category == paper -> bookshelf\nif obj == food_pizza -> living_room_shelf\nif category == personal and valuable and ctx.guests -> bedroom_drawer\nif obj == cup -> kitchen_cabinet\ndefault -> desk",
+ "critical_rule": null,
+ "n_rules": 2,
+ "n_exceptions": 3,
+ "n_ctx": 1,
+ "plausibility": 5
+}

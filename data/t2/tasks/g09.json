@@ -1,0 +1,12 @@
+{
+ "id": "t2/g09",
+ "suite": "t2",
+ "split": "test",
+ "description": "sampled from DSL",
+ "program": "if obj == address_book -> desk\nif obj == instrument_violin -> bookshelf\nif category == toiletry and ctx.toddler -> bathroom_cabinet\nif valuable and ctx.toddler -> desk\ndefault -> living_room_shelf",
+ "critical_rule": null,
+ "n_rules": 2,
+ "n_exceptions": 2,
+ "n_ctx": 2,
+ "plausibility": 5
+}

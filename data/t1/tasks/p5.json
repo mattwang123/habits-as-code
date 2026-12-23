@@ -1,0 +1,36 @@
+{
+ "id": "t1/p5",
+ "suite": "t1",
+ "split": "test",
+ "description": "Musician sharing a flat; instruments and electronics in the living room, linens in the dresser.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == instrument_violin -> closet\nif category == electronics -> living_room_shelf\nif category == leisure and ctx.guests -> living_room_shelf\nif category == leisure -> bookshelf\nif perishable -> fridge\nif category == drink -> fridge\nif category == food -> pantry\nif category == linen -> dresser\nif category == clothing -> dresser\ndefault -> kitchen_drawer",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  54,
+  10,
+  10,
+  60,
+  4,
+  60,
+  24,
+  40,
+  264
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  24,
+  6,
+  6,
+  36,
+  0,
+  24,
+  12,
+  16,
+  112
+ ]
+}

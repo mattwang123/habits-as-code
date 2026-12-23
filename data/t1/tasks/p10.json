@@ -1,0 +1,36 @@
+{
+ "id": "t1/p10",
+ "suite": "t1",
+ "split": "test",
+ "description": "Bathroom-centric routine; all toiletries and personal items in the bathroom, private things hidden from guests.",
+ "program": "if hazardous and ctx.toddler -> high_shelf\nif obj == hairdryer -> closet\nif category == toiletry -> bathroom_cabinet\nif category == personal and ctx.guests -> bedroom_drawer\nif category == personal -> bathroom_cabinet\nif category == linen -> laundry_room\nif category == clothing -> laundry_room\nif perishable -> fridge\nif category == food -> pantry\nif category == kitchenware -> kitchen_cabinet\ndefault -> entry_table",
+ "critical_rule": 0,
+ "n_rules": 10,
+ "n_exceptions": 1,
+ "fires_seen": [
+  34,
+  4,
+  48,
+  5,
+  5,
+  24,
+  40,
+  60,
+  60,
+  74,
+  210
+ ],
+ "fires_unseen": [
+  16,
+  0,
+  20,
+  4,
+  4,
+  12,
+  16,
+  36,
+  24,
+  26,
+  94
+ ]
+}
